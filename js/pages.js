@@ -38,12 +38,12 @@ function docs() {
         <div class="card">
         <h3>Elizabeth at 90: A Family Tribute（2016）</h3>
         <p>王室成員回顧家庭影像與女王生平，可與正式王室敘事對照。</p>
-        <a target="_blank" rel="noopener" href="https://www.imdb.com/title/tt5656876/">BBC 影片資訊 ↗</a>
+        <a target="_blank" rel="noopener" href="https://www.imdb.com/title/tt5656876/">IMDb 影片資訊 ↗</a>
         </div>
         <div class="card">
-        <h3>When the Queen Spoke to the Nation（2022）</h3>
-        <p>女王在新冠疫情期間的演説發表（2020）</p>
-        <a target="_blank" rel="noopener" href="https://www.instagram.com/p/B-nDQbJHOmv/">Instergram 影片資訊 ↗</a>
+        <h3>女王疫情期間發表的演説</h3>
+        <p>女王於2020年疫情期間向國民發表演説。</p>
+        <a target="_blank" rel="noopener" href="https://www.instagram.com/p/B-nDQbJHOmv/">Instagram 觀看演説 ↗</a>
         </div>
         </div>
         <h2>主要史料</h2>
