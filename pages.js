@@ -38,12 +38,12 @@ function docs() {
         <div class="card">
         <h3>Elizabeth at 90: A Family Tribute（2016）</h3>
         <p>王室成員回顧家庭影像與女王生平，可與正式王室敘事對照。</p>
-        <a target="_blank" rel="noopener" href="https://www.bbc.co.uk/search?q=Elizabeth%20at%2090%20A%20Family%20Tribute">BBC 搜尋影片資訊 ↗</a>
+        <a target="_blank" rel="noopener" href="https://www.imdb.com/title/tt5656876/">BBC 影片資訊 ↗</a>
         </div>
         <div class="card">
         <h3>When the Queen Spoke to the Nation（2022）</h3>
         <p>回顧女王對國家發表重要談話的歷史背景。</p>
-        <a target="_blank" rel="noopener" href="https://www.bbc.co.uk/search?q=When%20the%20Queen%20Spoke%20to%20the%20Nation">BBC 搜尋影片資訊 ↗</a>
+        <a target="_blank" rel="noopener" href="https://www.instagram.com/p/B-nDQbJHOmv/">Instergram 影片資訊 ↗</a>
         </div>
         </div>
         <h2>主要史料</h2>
