@@ -31,19 +31,19 @@ function docs() {
         <h2>推薦紀錄片</h2>
         <div class="grid">
         <div class="card">
-        <h3>Elizabeth: The Unseen Queen（2022）</h3>
-        <p>BBC 製作，使用王室私人家庭影片，適合認識女王童年與家庭生活。</p>
-        <a target="_blank" rel="noopener" href="https://www.bfi.org.uk/news/elizabeth-unseen-queen-bbc-bfi-national-archive">BFI 介紹 ↗</a>
+        <h3>Queen Elizabeth II: Her Story, Our Century（2026）</h3>
+        <p>她的故事，我們的世紀</p>
+        <a target="_blank" rel="noopener" href="https://www.bbc.co.uk/programmes/m002vfqx">BBC 影片資訊 ↗</a>
         </div>
         <div class="card">
         <h3>Elizabeth at 90: A Family Tribute（2016）</h3>
         <p>王室成員回顧家庭影像與女王生平，可與正式王室敘事對照。</p>
-        <a target="_blank" rel="noopener" href="https://www.imdb.com/title/tt5656876/">BBC 影片資訊 ↗</a>
+        <a target="_blank" rel="noopener" href="https://www.imdb.com/title/tt5656876/">IMDb 影片資訊 ↗</a>
         </div>
         <div class="card">
-        <h3>When the Queen Spoke to the Nation（2022）</h3>
-        <p>回顧女王對國家發表重要談話的歷史背景。</p>
-        <a target="_blank" rel="noopener" href="https://www.instagram.com/p/B-nDQbJHOmv/">Instergram 影片資訊 ↗</a>
+        <h3>女王疫情期間發表的演説</h3>
+        <p>女王於2020年疫情期間向國民發表演説。</p>
+        <a target="_blank" rel="noopener" href="https://www.instagram.com/p/B-nDQbJHOmv/">Instagram 觀看演説 ↗</a>
         </div>
         </div>
         <h2>主要史料</h2>
